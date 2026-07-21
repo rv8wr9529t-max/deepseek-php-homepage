@@ -1,4 +1,4 @@
-# DeepSeek PHP 高级个人主页
+# Premium PHP Personal Homepage
 
 这是一个专为虚拟主机和轻量级服务器设计的**单文件**高级个人主页。它不仅拥有极具现代工业感的前端视觉设计，还内置了一个功能完备的后台管理系统，让您可以直接在浏览器中修改所有内容，而无需触碰任何代码。
 
@@ -20,7 +20,7 @@
 ## 📂 文件结构
 
 ```
-deepseek-php-homepage/
+premium-php-homepage/
 ├── index.php          # 核心应用文件（包含所有功能）
 ├── README.md          # 项目说明文档
 ├── LICENSE            # MIT 许可证
